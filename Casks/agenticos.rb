@@ -1,12 +1,12 @@
 cask "agenticos" do
-  version "1.130.0"
+  version "1.131.0"
   on_arm do
-    sha256 "583c52e75f70e77c2e6458f1ff8a94eb6cab7a7571bfdc0f52021d71ca5bb3b3"
-    url "https://github.com/vstorm-co/agenticos/releases/download/v1.130.0/AgenticOS_1.130.0_aarch64.dmg"
+    sha256 "0bb0cd7fc27b287db0d5210c25eb6f59382e9a35bb6a9e65ec0ae9992b9a6f06"
+    url "https://github.com/vstorm-co/agenticos/releases/download/v1.131.0/AgenticOS_1.131.0_aarch64.dmg"
   end
   on_intel do
-    sha256 "d4e2ad2be0796246cc45bdcfd9fb72e83a0929159e7371e7f32ccd6a9b7132bd"
-    url "https://github.com/vstorm-co/agenticos/releases/download/v1.130.0/AgenticOS_1.130.0_x64.dmg"
+    sha256 "389563bc31972e14fc66d151b9d1e9230e48e47303cfc420cfa1796f0cc4bb10"
+    url "https://github.com/vstorm-co/agenticos/releases/download/v1.131.0/AgenticOS_1.131.0_x64.dmg"
   end
   name "AgenticOS"
   desc "Build, run and govern your company's AI agents"
